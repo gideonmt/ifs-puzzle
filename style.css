@@ -1,0 +1,107 @@
+:root {
+  --ink: #000;
+  --paper: #fff;
+  --gray: #888;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 24px;
+  font: 13px/1.5 monospace;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+h1 {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 16px;
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.panel {
+  flex: 1 1 460px;
+  min-width: 320px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid var(--gray);
+  padding: 2px;
+  text-align: center;
+}
+
+th {
+  font-weight: bold;
+  background: var(--paper);
+  padding: 4px;
+}
+
+input[type=number] {
+  width: 100%;
+  border: none;
+  font: inherit;
+  text-align: center;
+  background: transparent;
+  color: var(--ink);
+  padding: 3px 0;
+}
+
+input[type=number]:focus { outline: 1px solid var(--ink); }
+
+button {
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+button.x {
+  border-color: var(--gray);
+  padding: 1px 6px;
+}
+
+.controls {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+label { white-space: nowrap; }
+
+.controls input[type=number] {
+  font: inherit;
+  border: 1px solid var(--gray);
+  background: var(--paper);
+  color: var(--ink);
+  padding: 3px;
+  width: 84px;
+  text-align: center;
+}
+
+canvas {
+  border: 1px solid var(--ink);
+  display: block;
+  background: var(--paper);
+}

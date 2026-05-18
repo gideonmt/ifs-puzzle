@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IFS Explorer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>IFS EXPLORER</h1>
+
+<div class="layout">
+
+  <div class="panel">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>xScale</th>
+          <th>yScale</th>
+          <th>rotation&deg;</th>
+          <th>shear&deg;</th>
+          <th>xShift</th>
+          <th>yShift</th>
+          <th>weight</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+
+    <div class="controls">
+      <button id="add">+ transformation</button>
+    </div>
+
+    <div class="controls">
+      <label>iterations
+        <input type="number" id="iters" value="120000" min="1000" step="10000">
+      </label>
+      <button id="render">RENDER</button>
+    </div>
+  </div>
+
+  <div class="panel" style="flex:0 0 auto;">
+    <canvas id="canvas" width="560" height="560"></canvas>
+  </div>
+
+</div>
+
+<script src="ifs.js"></script>
+
+</body>
+</html>
